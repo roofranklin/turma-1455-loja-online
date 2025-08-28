@@ -1,12 +1,14 @@
 import { Component } from '@angular/core';
-import { ProductListComponent } from './components/product-list/product-list.component';
+import { RouterOutlet } from '@angular/router';
+import { CartStatusComponent } from './components/cart-status/cart-status.component';
+import { CheckoutComponent } from './components/checkout/checkout.component';
 
 @Component({
   selector: 'app-root',
-  imports: [ProductListComponent],
+  imports: [RouterOutlet, CartStatusComponent, CheckoutComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
 export class AppComponent {
-  title = 'loja-produtos';
+  title = 'Minha loja de produtos';
 }
